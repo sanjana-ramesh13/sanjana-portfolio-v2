@@ -1,0 +1,1 @@
+Rename your portrait/photo to profile.jpg and place it in this same folder. The homepage will use it as the full-screen background image.
